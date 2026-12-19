@@ -1,1 +1,0 @@
-this is Minecraft but 2D(flat). it has a back layer, that's all the depth in the game. wasd or on-screen joystick to move. shift or crouch button to crouch. read sidebar for privacy policy. other than that, have fun, build, and explore! =D
